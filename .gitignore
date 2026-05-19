@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+checkpoints/
+/tmp/datalake/
+outputs/analytics/*.csv
+.env
+.DS_Store
+venv/

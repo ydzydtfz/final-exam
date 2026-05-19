@@ -1,0 +1,3 @@
+Full scan time: 0.128s
+Filtered time: 0.131s
+Speedup: 0.97x
